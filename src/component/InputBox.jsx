@@ -11,6 +11,7 @@ const InputBox = ({
   currencyDisable = false,
   className = "",
 }) => {
+  
     const amountInputId = useId();
   return (
     <div className={`input-box-container flex flex-col gap-2 ${className}`}>
